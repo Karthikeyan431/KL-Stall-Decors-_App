@@ -1,4 +1,3 @@
-  GNU nano 8.7                                                 src/components/ChatWidget.jsx
 // src/components/ChatWidget.jsx
 import React, { useState, useEffect, useRef, useContext } from "react";
 import { ThemeContext } from "../contexts/ThemeContext";
